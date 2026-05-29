@@ -1,0 +1,8 @@
+{
+  "name": "Amelioration Inc.",
+  "description": "High-converting corporate landing page for Amelioration Inc, focusing on team capability enhancement and profit optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
